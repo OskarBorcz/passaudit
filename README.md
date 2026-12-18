@@ -32,7 +32,7 @@ słownik demonstracyjny:
 passaudit build-db data/sample_wordlist.txt --db passaudit.db
 ```
 
-Do pełnych badań z Rozdziału 5 podaj pobrane pliki (np. `rockyou.txt`, `sjp.txt`, listy z `SecLists`):
+Do pełnych badań z Rozdziału 5 pliki (np. `rockyou.txt`, `sjp.txt`, listy z `SecLists`):
 
 ```bash
 passaudit build-db rockyou.txt sjp.txt seclists.txt --db passaudit.db
@@ -44,7 +44,7 @@ passaudit build-db rockyou.txt sjp.txt seclists.txt --db passaudit.db
 passaudit check --db passaudit.db --policy policy.yaml
 ```
 
-Do szybkiego zrzutu ekranu (np. dla hasła `Lato2026!` z podrozdziału 4.6 pracy):
+Do szybkiego zrzutu ekranu (np. dla hasła `Lato2026!`):
 
 ```bash
 passaudit check --password "Lato2026!" --show --db passaudit.db --policy policy.yaml
@@ -56,7 +56,7 @@ passaudit check --password "Lato2026!" --show --db passaudit.db --policy policy.
 passaudit batch data/sample_batch.txt --db passaudit.db --policy policy.yaml --json raport.json --csv raport.csv --html raport.html
 ```
 
-Po zakończeniu otwórz wygenerowany plik `raport.html` w przeglądarce — zawiera wskaźniki KPI, rozkład klas bezpieczeństwa oraz analizę luki klasycznych reguł złożoności.
+Po zakończeniu plik `raport.html` — zawiera wskaźniki KPI, rozkład klas bezpieczeństwa oraz analizę luki klasycznych reguł złożoności.
 
 ### 4. Uruchomienie 42 testów jednostkowych
 
