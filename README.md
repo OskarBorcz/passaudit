@@ -61,7 +61,7 @@ Po zakończeniu plik `raport.html` — zawiera wskaźniki KPI, rozkład klas bez
 ### 4. Uruchomienie 42 testów jednostkowych
 
 ```bash
-python -m pytest -vvc
+python -m pytest -vc
 ```
 
 ## Struktura projektu
