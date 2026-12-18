@@ -1,0 +1,92 @@
+{
+  "repeats": 5,
+  "sqlite_init_mean_s": 0.0008,
+  "sqlite_init_std_s": 0.00013,
+  "sqlite_base_rss_mb": 32.86,
+  "fresh_10k_runs_s": [
+    1.4341,
+    1.4054,
+    1.3871
+  ],
+  "batch_stats": [
+    {
+      "size": 1000,
+      "warmup_s": 0.1329,
+      "runs_s": [
+        0.1288,
+        0.1307,
+        0.1304,
+        0.1296,
+        0.1291
+      ],
+      "time_mean_s": 0.1297,
+      "time_std_s": 0.0008,
+      "avg_ms_mean": 0.1297,
+      "avg_ms_std": 0.0008,
+      "throughput_mean": 7709.2,
+      "throughput_std": 47.8,
+      "tracemalloc_mb": 1.99,
+      "rss_max_mb": 54.25
+    },
+    {
+      "size": 10000,
+      "warmup_s": 1.399,
+      "runs_s": [
+        1.3971,
+        1.3948,
+        1.3929,
+        1.3822,
+        1.3906
+      ],
+      "time_mean_s": 1.3915,
+      "time_std_s": 0.0057,
+      "avg_ms_mean": 0.1392,
+      "avg_ms_std": 0.0006,
+      "throughput_mean": 7186.6,
+      "throughput_std": 29.8,
+      "tracemalloc_mb": 19.64,
+      "rss_max_mb": 56.84
+    },
+    {
+      "size": 50000,
+      "warmup_s": 6.9027,
+      "runs_s": [
+        6.7473,
+        6.6868,
+        6.6995,
+        6.6976,
+        6.7036
+      ],
+      "time_mean_s": 6.7069,
+      "time_std_s": 0.0234,
+      "avg_ms_mean": 0.1341,
+      "avg_ms_std": 0.0005,
+      "throughput_mean": 7455.0,
+      "throughput_std": 25.9,
+      "tracemalloc_mb": 98.05,
+      "rss_max_mb": 143.45
+    },
+    {
+      "size": 100000,
+      "warmup_s": 13.8492,
+      "runs_s": [
+        13.5546,
+        13.5615,
+        13.7063,
+        13.7831,
+        13.659
+      ],
+      "time_mean_s": 13.6529,
+      "time_std_s": 0.0973,
+      "avg_ms_mean": 0.1365,
+      "avg_ms_std": 0.001,
+      "throughput_mean": 7324.8,
+      "throughput_std": 52.1,
+      "tracemalloc_mb": 195.82,
+      "rss_max_mb": 253.91
+    }
+  ],
+  "naive_set_init_mean_s": 3.363,
+  "naive_set_init_std_s": 0.017,
+  "naive_set_rss_mean_mb": 1325.48
+}

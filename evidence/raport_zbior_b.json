@@ -1,0 +1,36 @@
+{
+  "tool": "PassAudit",
+  "version": "1.0.0",
+  "generated_at": "2026-12-13T13:31:48",
+  "summary": {
+    "total_passwords": 100000,
+    "elapsed_seconds": 27.4877,
+    "throughput_per_sec": 3638.0,
+    "avg_time_ms": 0.2749,
+    "avg_length": 9.98,
+    "avg_entropy": 55.36,
+    "avg_score": 20.27,
+    "class_distribution": {
+      "Bardzo słabe": 71208,
+      "Słabe": 11799,
+      "Średnie": 8065,
+      "Silne": 3096,
+      "Bardzo silne": 5832
+    },
+    "classic_policy_passed": 20105,
+    "classic_policy_but_weak": 12976,
+    "classic_policy_weak_ratio": 64.54,
+    "dictionary_compromised_count": 83505,
+    "top_weaknesses": {
+      "Zbyt krótka długość": 83054,
+      "Słownik / baza wycieków": 56917,
+      "Mała różnorodność klas znaków": 53960,
+      "Mutacja słownikowa (leetspeak/afiksy)": 22490,
+      "Data lub rocznik": 18088,
+      "Sekwencja klawiaturowa QWERTY": 7392,
+      "Powtórzenia / ciągi znaków": 5399,
+      "Podciąg słownikowy": 4098
+    },
+    "peak_memory_mb": 0.0
+  }
+}

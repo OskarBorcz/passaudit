@@ -1,0 +1,81 @@
+{
+  "seed": 42,
+  "total_passwords": 1000,
+  "groups": {
+    "A1_proste_slownikowe": {
+      "count": 200,
+      "avg_score": 4.73,
+      "dominant_class": "Bardzo słabe",
+      "class_distribution": {
+        "Bardzo słabe": 200,
+        "Słabe": 0,
+        "Średnie": 0,
+        "Silne": 0,
+        "Bardzo silne": 0
+      },
+      "metric": "exact_match",
+      "metric_hits": 200,
+      "metric_percent": 100.0
+    },
+    "A2_polskie_mutacje_daty": {
+      "count": 200,
+      "avg_score": 24.42,
+      "dominant_class": "Słabe",
+      "class_distribution": {
+        "Bardzo słabe": 60,
+        "Słabe": 128,
+        "Średnie": 12,
+        "Silne": 0,
+        "Bardzo silne": 0
+      },
+      "metric": "mutated_or_date_detected",
+      "metric_hits": 196,
+      "metric_percent": 98.0
+    },
+    "A3_wzorce_klawiaturowe": {
+      "count": 200,
+      "avg_score": 15.91,
+      "dominant_class": "Bardzo słabe",
+      "class_distribution": {
+        "Bardzo słabe": 152,
+        "Słabe": 43,
+        "Średnie": 0,
+        "Silne": 5,
+        "Bardzo silne": 0
+      },
+      "metric": "keyboard_pattern_detected",
+      "metric_hits": 174,
+      "metric_percent": 87.0
+    },
+    "A4_frazy_haslowe": {
+      "count": 200,
+      "avg_score": 85.82,
+      "dominant_class": "Bardzo silne",
+      "class_distribution": {
+        "Bardzo słabe": 0,
+        "Słabe": 0,
+        "Średnie": 0,
+        "Silne": 0,
+        "Bardzo silne": 200
+      },
+      "metric": "rated_strong_or_very_strong",
+      "metric_hits": 200,
+      "metric_percent": 100.0
+    },
+    "A5_losowe_menedzer": {
+      "count": 200,
+      "avg_score": 98.38,
+      "dominant_class": "Bardzo silne",
+      "class_distribution": {
+        "Bardzo słabe": 0,
+        "Słabe": 0,
+        "Średnie": 0,
+        "Silne": 10,
+        "Bardzo silne": 190
+      },
+      "metric": "rated_very_strong_no_fp",
+      "metric_hits": 190,
+      "metric_percent": 95.0
+    }
+  }
+}

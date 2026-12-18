@@ -1,0 +1,19 @@
+====================================================================================
+PASSAUDIT - ROZSZERZONE POMIARY WYDAJNOSCIOWE (n=5 powtorzen + warm-up)
+Data uruchomienia: 2026-12-13 14:37:09
+Metodyka: osobny pomiar czasu (bez narzutu tracemalloc) oraz osobny pomiar pamieci
+====================================================================================
+
+[1/4] Inicjalizacja SQLite (n=5): 0.0008 +/- 0.0001 s | Bazowy RSS: 32.86 MB
+
+[2/4] Test wplywu pamieci podrecznej (paczka 10 000 hasel)...
+  Swieze polaczenia SQLite (n=3) : [1.434, 1.405, 1.387] s (sr: 1.409 s)
+
+[3/4] Pomiary skalowalnosci (1 warm-up + n=5 powtorzen czasowych + pomiar RAM)...
+  Paczka    1000 | warm-up:  0.133 s | sr. czas:  0.130 +/- 0.001 s | haslo: 0.130 +/- 0.001 ms | przep.:   7709 +/-   48 h/s | tracemalloc:   1.99 MB | max RSS:  54.25 MB
+  Paczka   10000 | warm-up:  1.399 s | sr. czas:  1.392 +/- 0.006 s | haslo: 0.139 +/- 0.001 ms | przep.:   7187 +/-   30 h/s | tracemalloc:  19.64 MB | max RSS:  56.84 MB
+  Paczka   50000 | warm-up:  6.903 s | sr. czas:  6.707 +/- 0.023 s | haslo: 0.134 +/- 0.000 ms | przep.:   7455 +/-   26 h/s | tracemalloc:  98.05 MB | max RSS: 143.45 MB
+  Paczka  100000 | warm-up: 13.849 s | sr. czas: 13.653 +/- 0.097 s | haslo: 0.137 +/- 0.001 ms | przep.:   7325 +/-   52 h/s | tracemalloc: 195.82 MB | max RSS: 253.91 MB
+
+[4/4] Wariant naiwny (Python set w RAM dla rockyou.txt, n=3)...
+  Czas inicjalizacji (set): 3.36 +/- 0.02 s | Szczytowy RSS: 1325.48 MB

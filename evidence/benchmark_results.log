@@ -1,0 +1,59 @@
+==============================================================================
+PASSAUDIT - RAPORT DOWODOWY I POMIARY WYDAJNOSCIOWE
+Data uruchomienia : 2026-12-13 13:31:02
+System operacyjny : Windows 11 (10.0.26300)
+Python            : 3.14.11
+Baza SQLite       : passaudit.db (302.25 MB)
+Pomiar RSS psutil : TAK
+==============================================================================
+
+[1/5] Uruchamianie 42 testow jednostkowych (pytest)...
+  Wynik pytest : ============================= 42 passed in 0.15s ==============================
+  Zapisano log : evidence/pytest_results.log
+
+  Czas inicjalizacji AuditEngine (SQLite): 0.0011 s (RSS: 36.47 MB)
+
+[2/5] Scenariusz 1: Analiza Zbioru A (1 000 hasel, seed=42)...
+  A1_proste_slownikowe      | sr. wynik:  4.73/100 | dominujaca: Bardzo słabe   | exact_match: 100.00% (200/200)
+  A2_polskie_mutacje_daty   | sr. wynik: 24.42/100 | dominujaca: Słabe          | mutated_or_date_detected:  98.00% (196/200)
+  A3_wzorce_klawiaturowe    | sr. wynik: 15.91/100 | dominujaca: Bardzo słabe   | keyboard_pattern_detected:  87.00% (174/200)
+  A4_frazy_haslowe          | sr. wynik: 85.82/100 | dominujaca: Bardzo silne   | rated_strong_or_very_strong: 100.00% (200/200)
+  A5_losowe_menedzer        | sr. wynik: 98.38/100 | dominujaca: Bardzo silne   | rated_very_strong_no_fp:  95.00% (190/200)
+  Zapisano     : evidence/zbior_a.txt, evidence/raport_zbior_a.json
+
+[3/5] Scenariusz 3: Pomiary wydajnosciowe i skalowalnosci RAM (rosnaco)...
+    Paczka |  Czas [s] | Sr. czas [ms] | Przep. [h/s] | Peak tracemalloc [MB] |  RSS [MB]
+  --------------------------------------------------------------------------------------
+      1000 |      0.27 |         0.273 |         3668 |                  2.00 |     49.98
+     10000 |      2.81 |         0.281 |         3558 |                 19.64 |     67.83
+     50000 |     14.18 |         0.284 |         3526 |                 98.05 |    153.18
+    100000 |     27.49 |         0.275 |         3638 |                195.81 |    260.49
+
+[4/5] Scenariusz 2: Analiza wynikow Zbioru B (100 000 hasel, seed=142)...
+  Przebadano          : 100000
+  Rozklad klas        : {'Bardzo słabe': 71208, 'Słabe': 11799, 'Średnie': 8065, 'Silne': 3096, 'Bardzo silne': 5832}
+  Klasyczna polityka  : 20105 (20.11%)
+  W tym slabe/b.slabe : 12976 (64.54%)
+  Dominujace przyczyny degradacji (lacznie = 100%):
+    - slownik_lub_mutacja         :  12688 (97.78%)
+    - sekwencja_klawiaturowa      :    286 ( 2.20%)
+    - data_lub_rocznik            :      2 ( 0.02%)
+  Zapisano     : evidence/zbior_b_100k.txt, evidence/raport_zbior_b.json, evidence/raport_zbior_b.html
+
+  Weryfikacja hasel z tabeli (PassAudit):
+    password123            | entropia:  56.87 bit | wynik:  10 pkt (Bardzo słabe) | slownik: exact
+    Lato2026!              | entropia:  59.13 bit | wynik:  17 pkt (Bardzo słabe) | slownik: mutated
+    Krakow1995!            | entropia:  72.27 bit | wynik:  22 pkt (Słabe) | slownik: mutated
+    P0l$k@2025!            | entropia:  72.27 bit | wynik:  22 pkt (Słabe) | slownik: mutated
+    1qaz@WSX3edc           | entropia:  78.84 bit | wynik:   7 pkt (Bardzo słabe) | slownik: exact
+    zielony-rower-chmura   | entropia: 117.65 bit | wynik:  86 pkt (Bardzo silne) | slownik: none
+    mX9#vL2!pQ7$zR4@       | entropia: 105.12 bit | wynik: 100 pkt (Bardzo silne) | slownik: none
+
+[5/5] Test wariantu naiwnego (wczytanie rockyou.txt do Python set w RAM)...
+  Zaladowano unikalnych hasel : 13,830,162
+  Czas inicjalizacji (set)    : 3.30 s (vs SQLite: 0.0011 s)
+  Zuzycie RAM procesu (RSS)   : 1549.73 MB (przyrost: +1291.89 MB)
+
+==============================================================================
+ZAKONCZONO POMYSLNIE. Wszystkie artefakty zapisano w katalogu: evidence/
+==============================================================================

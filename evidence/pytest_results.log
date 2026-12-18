@@ -1,0 +1,51 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.11, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\oskar\Desktop\seminarium\paass1\passaudit\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\oskar\Desktop\seminarium\paass1\passaudit
+configfile: pyproject.toml
+collecting ... collected 42 items
+
+tests/test_passaudit.py::TestPassAudit::test_01_default_policy_values PASSED [  2%]
+tests/test_passaudit.py::TestPassAudit::test_02_load_policy_from_yaml_file PASSED [  4%]
+tests/test_passaudit.py::TestPassAudit::test_03_missing_policy_file_falls_back_to_defaults PASSED [  7%]
+tests/test_passaudit.py::TestPassAudit::test_04_empty_password_complexity PASSED [  9%]
+tests/test_passaudit.py::TestPassAudit::test_05_lowercase_only_alphabet_and_entropy PASSED [ 11%]
+tests/test_passaudit.py::TestPassAudit::test_06_full_ascii_alphabet_size_95 PASSED [ 14%]
+tests/test_passaudit.py::TestPassAudit::test_07_entropy_for_krakow1995 PASSED [ 16%]
+tests/test_passaudit.py::TestPassAudit::test_08_entropy_for_random_16_char PASSED [ 19%]
+tests/test_passaudit.py::TestPassAudit::test_09_classic_policy_passed_for_8_chars_4_classes PASSED [ 21%]
+tests/test_passaudit.py::TestPassAudit::test_10_classic_policy_failed_for_passphrase_without_digits PASSED [ 23%]
+tests/test_passaudit.py::TestPassAudit::test_11_missing_requirements_populated PASSED [ 26%]
+tests/test_passaudit.py::TestPassAudit::test_12_detect_qwerty_horizontal_walk PASSED [ 28%]
+tests/test_passaudit.py::TestPassAudit::test_13_detect_qwerty_column_walk_with_shift PASSED [ 30%]
+tests/test_passaudit.py::TestPassAudit::test_14_detect_qwerty_reverse_column_walk PASSED [ 33%]
+tests/test_passaudit.py::TestPassAudit::test_15_no_keyboard_false_positive_on_random PASSED [ 35%]
+tests/test_passaudit.py::TestPassAudit::test_16_no_keyboard_false_positive_on_polish_passphrase PASSED [ 38%]
+tests/test_passaudit.py::TestPassAudit::test_17_detect_year_pattern PASSED [ 40%]
+tests/test_passaudit.py::TestPassAudit::test_18_detect_full_date_iso_format PASSED [ 42%]
+tests/test_passaudit.py::TestPassAudit::test_19_detect_full_date_ddmmyyyy PASSED [ 45%]
+tests/test_passaudit.py::TestPassAudit::test_20_detect_repeated_chars_and_substrings PASSED [ 47%]
+tests/test_passaudit.py::TestPassAudit::test_21_detect_alphabetical_and_numeric_sequences PASSED [ 50%]
+tests/test_passaudit.py::TestPassAudit::test_22_normalize_polish_diacritics PASSED [ 52%]
+tests/test_passaudit.py::TestPassAudit::test_23_reverse_leetspeak PASSED [ 54%]
+tests/test_passaudit.py::TestPassAudit::test_24_build_db_deduplication PASSED [ 57%]
+tests/test_passaudit.py::TestPassAudit::test_25_exact_dictionary_match PASSED [ 59%]
+tests/test_passaudit.py::TestPassAudit::test_26_mutated_leetspeak_and_year_match_polska PASSED [ 61%]
+tests/test_passaudit.py::TestPassAudit::test_27_mutated_affix_strip_krakow PASSED [ 64%]
+tests/test_passaudit.py::TestPassAudit::test_28_substring_match_in_mixed_password PASSED [ 66%]
+tests/test_passaudit.py::TestPassAudit::test_29_passphrase_recognized_and_not_penalized PASSED [ 69%]
+tests/test_passaudit.py::TestPassAudit::test_30_random_password_has_no_dictionary_match PASSED [ 71%]
+tests/test_passaudit.py::TestPassAudit::test_31_classify_score_boundaries PASSED [ 73%]
+tests/test_passaudit.py::TestPassAudit::test_32_audit_password123_very_weak PASSED [ 76%]
+tests/test_passaudit.py::TestPassAudit::test_33_audit_lato2026_weak_or_very_weak PASSED [ 78%]
+tests/test_passaudit.py::TestPassAudit::test_34_audit_krakow1995_and_polska2025_weak PASSED [ 80%]
+tests/test_passaudit.py::TestPassAudit::test_35_audit_keyboard_walk_1qaz_weak PASSED [ 83%]
+tests/test_passaudit.py::TestPassAudit::test_36_audit_passphrase_strong_or_very_strong PASSED [ 85%]
+tests/test_passaudit.py::TestPassAudit::test_37_audit_random_password_very_strong PASSED [ 88%]
+tests/test_passaudit.py::TestPassAudit::test_38_batch_audit_summary_statistics PASSED [ 90%]
+tests/test_passaudit.py::TestPassAudit::test_39_password_masking PASSED  [ 92%]
+tests/test_passaudit.py::TestPassAudit::test_40_export_json_report PASSED [ 95%]
+tests/test_passaudit.py::TestPassAudit::test_41_export_csv_report PASSED [ 97%]
+tests/test_passaudit.py::TestPassAudit::test_42_export_html_report PASSED [100%]
+
+============================= 42 passed in 0.15s ==============================

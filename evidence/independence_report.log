@@ -1,0 +1,19 @@
+============================================================================
+WERYFIKACJA NIEZALEZNOSCI ZBIOROW TESTOWYCH OD BAZY SLOWNIKOWEJ (SQLITE)
+Liczba unikalnych rekordow w passaudit.db: 13,830,382
+============================================================================
+
+[ZBIOR A - 1 000 hasel]
+  A1 - Proste slownikowe (kontrola pozytywna)   | w bazie:  200/200 (100.00%)
+  A2 - Polskie mutacje i daty (niezalezny)      | w bazie:    0/200 (  0.00%)
+  A3 - Wzorce klawiaturowe (niezalezny)         | w bazie:   19/200 (  9.50%)
+  A4 - Frazy haslowe 16+ (niezalezny)           | w bazie:    0/200 (  0.00%)
+  A5 - Losowe z menedzera (niezalezny)          | w bazie:    0/200 (  0.00%)
+  Lacznie grupy niezalezne A2-A5 (800 hasel)    | w bazie:   19/800 (2.38%)
+
+[ZBIOR B - 100 000 hasel]
+  Obecne bezposrednio w bazie (exact overlap)   :  56921 ( 56.92%)
+  Niezalezne od bazy (brak exact match w DB)    :  43079 ( 43.08%)
+  Podzbior klasycznej polityki (8+ zn, 4 klasy) :  20105
+    - w tym obecne wprost w passaudit.db        :    497 (  2.47%)
+    - w tym NIEZALEZNE od bazy (poza DB)        :  19608 ( 97.53%)

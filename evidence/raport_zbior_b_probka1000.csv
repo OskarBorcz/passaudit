@@ -1,0 +1,1001 @@
+index,masked_password,length,entropy_bits,score,strength_class,meets_classic_policy,dictionary_match,weaknesses
+1,r******3,8,41.36,13,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'rower' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+2,L******?,8,52.56,31,Słabe,True,substring,Hasło zawiera znane podciągi słownikowe: lato | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+3,s**********1,12,62.04,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'starlights31' | Niska różnorodność klas znaków w krótkim haśle
+4,j******3,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jhall123' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+5,0*******1,9,29.9,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '036323611' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+6,r*****s,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'rangers' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+7,m*****n,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'macvirn' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+8,P********#,10,65.7,19,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'pilka' | Wykryto wzorzec daty lub rocznika: 2010 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+9,h*****1,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'hobson1' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+10,-*******************B,21,137.97,100,Bardzo silne,True,none,
+11,k*******2,9,46.53,12,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'kamil' | Wykryto wzorzec daty lub rocznika: 2012 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+12,9****2,6,19.93,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '904152' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+13,b*******y,9,42.3,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'bretmaddy' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+14,0********4,10,33.22,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '0850858134' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (085085) | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+15,2******5,8,26.58,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '24242665' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (2424) | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+16,b*********r,11,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'bladekiller' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+17,r********i,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'royerarchi' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+18,c**************e,16,75.21,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'conboninthehouse'
+19,9****5,6,19.93,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '947565' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+20,W************,13,85.41,25,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'warszawa' | Wykryto wzorzec daty lub rocznika: 2015
+21,c******8,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'cawley08' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+22,1********************L,22,144.54,100,Bardzo silne,True,none,
+23,2******0,8,26.58,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '25741500' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+24,l*****c,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'lyfcpfc' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+25,&******è,8,47.06,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '&é&à&ç_è' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+26,1***************!,17,111.69,24,Słabe,True,substring,"Hasło zawiera znane podciągi słownikowe: zawsx | Wykryto sekwencję klawiaturową QWERTY: 1qaz, @WSX, 3edc | Wykryto wzorzec daty lub rocznika: 2025"
+27,0*******4,9,29.9,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '042246314' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+28,R******4,8,47.63,12,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'rower' | Wykryto sekwencję klawiaturową QWERTY: wer3 | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+29,1*****4,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '1059874' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+30,g*******@,9,54.98,16,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'gory' | Wykryto wzorzec daty lub rocznika: 1974 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+31,z******1,8,48.87,7,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'zxcvbn' | Wykryto sekwencję klawiaturową QWERTY: zxcvbn | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+32,t*******c,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'timm0310c' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+33,7****7,6,19.93,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '774537' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+34,W*********0,11,65.5,26,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'warszawa' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+35,K********!,10,65.7,19,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'kotek' | Wykryto wzorzec daty lub rocznika: 1982 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+36,K******4,8,47.63,16,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'kotek' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+37,s******l,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'shantrel' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+38,K*******@,9,59.13,37,Słabe,True,substring,Hasło zawiera znane podciągi słownikowe: kasia | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+39,a************9,14,85.52,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'a7bk.123654789'
+40,T*******5,9,53.59,19,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'tomasz' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+41,d******7,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'dj309437' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+42,P********?,10,65.7,19,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'piotr' | Wykryto wzorzec daty lub rocznika: 1991 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+43,D******8,8,47.63,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'dewanye8' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+44,e*************5,15,77.55,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'eduardo47482055' | Niska różnorodność klas znaków w krótkim haśle
+45,p*******************J,21,137.97,100,Bardzo silne,True,none,
+46,8*****5,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '8368025' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+47,m***********4,13,67.21,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'masterdae2504' | Niska różnorodność klas znaków w krótkim haśle
+48,P********!,10,65.7,19,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'pawel' | Wykryto wzorzec daty lub rocznika: 1976 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+49,c*********,10,61.09,23,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'chmura' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+50,r******k,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'rankokak' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+51,j*****0,7,36.19,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jkl2030' | Wykryto wzorzec daty lub rocznika: 2030 | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+52,r**************d,16,75.21,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'rockingchairband'
+53,p*****o,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'pulotto' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+54,g********h,10,59.54,56,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+55,2******1,8,26.58,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '20260921' | Wykryto wzorzec daty lub rocznika: 20260921 | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+56,0********1,10,33.22,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '0874851341' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+57,p******h,8,51.28,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'poo!yooh' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+58,M****C,6,34.2,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'murdoc' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+59,4********1,10,33.22,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '4305024251' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+60,1**********c,12,62.04,5,Bardzo słabe,False,exact,"Dokładne dopasowanie w bazie wycieków/słowniku: '1qaz2wsx3edc' | Wykryto sekwencję klawiaturową QWERTY: 1qaz, 2wsx, 3edc | Niska różnorodność klas znaków w krótkim haśle"
+61,9******1,8,26.58,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '99552981' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+62,b***l,5,23.5,3,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'bulll' | Wykryto powtórzenia lub ciągi: powtórzenia znaków (lll) | Hasło jest krótsze niż zalecane minimum (5 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+63,j****4,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'j19m14' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+64,m*********m,11,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'mauernajeem' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+65,3*****5,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '3525275' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (5252) | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+66,a********0,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'amormio360' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+67,c******************k,20,117.65,86,Bardzo silne,False,none,
+68,q******1,8,48.87,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'qwerty#1' | Wykryto sekwencję klawiaturową QWERTY: qwerty | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+69,G********K,10,59.54,11,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'german02ck' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+70,v******7,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'venjoe87' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+71,l********5,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'luvgranny5' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+72,m*********-,11,72.27,48,Średnie,True,substring,Hasło zawiera znane podciągi słownikowe: mardzs | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+73,m*******s,9,42.3,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'misstears' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+74,7****0,6,19.93,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '711650' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+75,l****3,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'locos3' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+76,k******N,8,47.63,41,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+77,f******2,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'fabian32' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+78,r*****1,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'rrsexy1' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+79,a*******3,9,46.53,3,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'asdfgh123' | Wykryto sekwencję klawiaturową QWERTY: asdfgh | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+80,P*********?,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'polska' | Wykryto wzorzec daty lub rocznika: 1976 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+81,J****1,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jc2311' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+82,R**********$,12,78.84,25,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'rodzina' | Wykryto wzorzec daty lub rocznika: 1973
+83,s******8,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'sonpri28' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+84,G*******j,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+85,7*****9,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '7178459' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+86,A******6,8,47.63,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'aidenb16' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+87,s********5,10,51.7,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'smile12345' | Wykryto sekwencję klawiaturową QWERTY: e12345 | Wykryto powtórzenia lub ciągi: ciągi znaków (12345) | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+88,7*****3,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '7885673' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+89,r*************************n,27,158.83,86,Bardzo silne,False,none,
+90,K***********?,13,85.41,25,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'komputeri' | Wykryto wzorzec daty lub rocznika: 1969
+91,!********d,10,65.7,8,Bardzo słabe,True,exact,"Dokładne dopasowanie w bazie wycieków/słowniku: '!!1234abcd' | Wykryto sekwencję klawiaturową QWERTY: 1234 | Wykryto powtórzenia lub ciągi: ciągi znaków (1234, ABcd) | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)"
+92,j********0,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jess050190' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+93,W*********0,11,65.5,20,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'wroclaw' | Wykryto wzorzec daty lub rocznika: 1990 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+94,&********v,10,65.7,61,Silne,True,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+95,2********B,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '21foreverb' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+96,k*****1,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'keira01' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+97,J********3,10,59.54,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jake111883' | Wykryto powtórzenia lub ciągi: powtórzenia znaków (111) | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+98,e*****b,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'enetusb' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+99,y*****g,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'yaosung' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+100,j****e,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jlaree' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+101,k*********e,11,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'kinkykallie' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+102,p*********$,11,67.19,21,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'poznan' | Wykryto wzorzec daty lub rocznika: 1985 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+103,1***********!,13,85.41,25,Słabe,True,substring,"Hasło zawiera znane podciągi słownikowe: zawsx | Wykryto sekwencję klawiaturową QWERTY: 1qaz, @WSX, 3edc"
+104,z********#,10,65.7,26,Słabe,True,none,"Wykryto sekwencję klawiaturową QWERTY: zaq1, @WSX | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)"
+105,0*******9,9,29.9,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '065094379' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+106,K********@,10,65.7,19,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'kamil' | Wykryto wzorzec daty lub rocznika: 2002 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+107,i********n,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ilykhassan' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+108,b************5,14,72.38,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'beck730hank235' | Niska różnorodność klas znaków w krótkim haśle
+109,m***0,5,29.77,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ma1d0' | Hasło jest krótsze niż zalecane minimum (5 < 12 znaków)
+110,W*********,10,65.7,24,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'wiosna' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+111,j*************************h,27,158.83,86,Bardzo silne,False,none,
+112,W*********2,11,65.5,45,Średnie,False,substring,Hasło zawiera znane podciągi słownikowe: wakacje | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+113,n**********v,12,56.41,11,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'nvgfoiudanhv' | Niska różnorodność klas znaków w krótkim haśle
+114,l********?,10,61.09,23,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'lublin' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+115,s************1,14,72.38,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'somostuyyo1101' | Niska różnorodność klas znaków w krótkim haśle
+116,s******1,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'sandova1' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+117,c**********y,12,56.41,11,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'coolnafranky' | Niska różnorodność klas znaków w krótkim haśle
+118,d****n,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'dasien' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+119,P********#,10,65.7,19,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'pilka' | Wykryto wzorzec daty lub rocznika: 1987 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+120,j******e,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'javamike' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+121,z********!,10,61.09,10,Bardzo słabe,False,mutated,"Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'zaq12wsx' | Wykryto sekwencję klawiaturową QWERTY: zaq1, 2wsx | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)"
+122,K*****@,7,45.99,38,Słabe,False,none,Hasło jest krótsze niż zalecane minimum (7 < 12 znaków)
+123,d******a,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'devi4eva' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+124,z********9,10,65.7,10,Bardzo słabe,True,mutated,"Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'zaq1@wsx' | Wykryto sekwencję klawiaturową QWERTY: zaq1, @WSX | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)"
+125,z********!,10,61.09,32,Słabe,False,substring,Hasło zawiera znane podciągi słownikowe: ameki | Wykryto wzorzec daty lub rocznika: 1996 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+126,0*******4,9,29.9,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '095845494' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+127,s**********@,12,73.3,29,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'szczecin'
+128,1******w,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '1040kmww' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+129,W***********?,13,85.41,25,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'warszawa' | Wykryto wzorzec daty lub rocznika: 1980
+130,k*******3,9,46.53,12,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'kotek' | Wykryto wzorzec daty lub rocznika: 2013 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+131,n***********e,13,61.11,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'nosermediocre' | Niska różnorodność klas znaków w krótkim haśle
+132,O********6,10,59.54,11,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'owenwood06' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+133,J********3,10,59.54,18,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'jesien' | Wykryto wzorzec daty lub rocznika: 2003 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+134,s************l,14,65.81,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'savagesoftball' | Niska różnorodność klas znaków w krótkim haśle
+135,1***********@,13,79.41,11,Bardzo słabe,False,mutated,"Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'qaz2wsx' | Wykryto sekwencję klawiaturową QWERTY: 1qaz, 2wsx | Wykryto wzorzec daty lub rocznika: 2026"
+136,g****y,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'geoguy' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+137,m*****************o,19,111.77,86,Bardzo silne,False,none,
+138,0*******7,9,29.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '087544477' | Wykryto powtórzenia lub ciągi: powtórzenia znaków (444) | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+139,s******r,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'shanemer' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+140,i*****6,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ithica6' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+141,2*****4,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '2191514' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+142,o****m,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'oulram' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+143,s******9,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'sojini89' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+144,n****i,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ngumbi' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+145,g******@,8,48.87,17,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'gory' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+146,1********9,10,65.7,18,Bardzo słabe,True,substring,"Hasło zawiera znane podciągi słownikowe: zawsx | Wykryto sekwencję klawiaturową QWERTY: 1qaz, @WSX | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)"
+147,K**************X,16,105.12,100,Bardzo silne,True,none,
+148,m******h,8,37.6,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'mararuth' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (arar) | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+149,l*******z,9,42.3,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'luvsuckzz' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+150,t*****6,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'tyree06' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+151,J******6,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jojo0116' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (jojo) | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+152,o**********e,12,56.41,11,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'overlordlove' | Niska różnorodność klas znaków w krótkim haśle
+153,Z*******#,9,59.13,17,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'zima' | Wykryto wzorzec daty lub rocznika: 1971 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+154,1************9,14,91.98,26,Słabe,True,substring,"Hasło zawiera znane podciągi słownikowe: zawsx | Wykryto sekwencję klawiaturową QWERTY: 1qaz, @WSX, 3edc"
+155,f******5,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'fi121285' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (1212) | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+156,t****2,6,36.65,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'tk-422' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków)
+157,d*******1,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'damedash1' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+158,q*******S,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+159,b*****************************k,31,182.36,86,Bardzo silne,False,none,
+160,2*****5,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '2754575' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+161,A*******#,9,59.13,17,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'anna' | Wykryto wzorzec daty lub rocznika: 1974 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+162,i******U,8,47.63,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'iki8pobu' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+163,c****i,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'chayni' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+164,t*****e,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 't0akase' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+165,1*****e,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '18namie' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+166,1********7,10,33.22,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '1087988707' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+167,z******!,8,48.87,17,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'zima' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+168,l******i,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'louvenji' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+169,V*************s,15,98.55,95,Bardzo silne,True,none,
+170,1***********!,13,85.41,20,Bardzo słabe,True,substring,"Hasło zawiera znane podciągi słownikowe: zawsx | Wykryto sekwencję klawiaturową QWERTY: 1qaz, @WSX | Wykryto wzorzec daty lub rocznika: 2025"
+171,f********r,10,59.54,56,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+172,w****l,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'wormel' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+173,p*****c,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'pattymc' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+174,P*********$,11,72.27,39,Słabe,True,substring,Hasło zawiera znane podciągi słownikowe: poznan | Wykryto wzorzec daty lub rocznika: 2019 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+175,1***********!,13,79.41,25,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'q2w3e4r' | Wykryto wzorzec daty lub rocznika: 2025
+176,C*******w,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+177,1***********@,13,79.41,25,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'q2w3e4r' | Wykryto wzorzec daty lub rocznika: 2026
+178,1******x,8,41.36,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '123asdex' | Wykryto sekwencję klawiaturową QWERTY: asde | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+179,A******$,8,52.56,18,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'anna' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+180,z*******!,9,54.98,4,Bardzo słabe,False,exact,"Dokładne dopasowanie w bazie wycieków/słowniku: 'zaq12wsx!' | Wykryto sekwencję klawiaturową QWERTY: zaq1, 2wsx | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)"
+181,G********$,10,65.7,24,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'gdansk' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+182,G******7,8,47.63,13,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'gory' | Wykryto wzorzec daty lub rocznika: 2017 | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+183,S********2,10,59.54,18,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'szkola' | Wykryto wzorzec daty lub rocznika: 2012 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+184,l******d,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'lukewood' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+185,t***********0,13,67.21,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'thebadboy2010' | Wykryto wzorzec daty lub rocznika: 2010 | Niska różnorodność klas znaków w krótkim haśle
+186,l*******b,9,46.53,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'loka1992b' | Wykryto wzorzec daty lub rocznika: 1992 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+187,q********!,10,58.83,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'qweasdzxc!' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+188,t**************a,16,94.12,82,Bardzo silne,False,none,
+189,X*******9,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+190,p*****1,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'poetry1' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+191,z******X,8,52.56,4,Bardzo słabe,True,exact,"Dokładne dopasowanie w bazie wycieków/słowniku: 'zaq1@wsx' | Wykryto sekwencję klawiaturową QWERTY: zaq1, @WSX | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)"
+192,C******n,8,47.63,41,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+193,X****************@,18,118.26,100,Bardzo silne,True,none,
+194,l******4,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'love1024' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+195,s*******4,9,54.98,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 's_m_s_0_4' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+196,o************d,14,65.81,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'orutrazirtapad' | Niska różnorodność klas znaków w krótkim haśle
+197,c****************o,18,105.89,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'common+wearetherao'
+198,L*********!,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'lublin' | Wykryto wzorzec daty lub rocznika: 1965 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+199,b********e,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'barryzelle' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+200,z************@,14,85.52,11,Bardzo słabe,False,mutated,"Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'zaq12wsx' | Wykryto sekwencję klawiaturową QWERTY: zaq1, 2wsx | Wykryto wzorzec daty lub rocznika: 2026"
+201,W*********0,11,65.5,20,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'wakacje' | Wykryto wzorzec daty lub rocznika: 1980 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+202,k***************k,17,100.0,85,Bardzo silne,False,none,
+203,K*******2,9,53.59,15,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'kamili' | Wykryto wzorzec daty lub rocznika: 1992 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+204,r*****0,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ray3480' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+205,P*****6,7,41.68,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'pan1426' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków)
+206,p*****8,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'parki08' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+207,D*******M,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+208,2*****6,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '2229566' | Wykryto powtórzenia lub ciągi: powtórzenia znaków (222) | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+209,s********9,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'sissy14789' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+210,r*******8,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ronshae08' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+211,e*******2,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ewancoh12' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+212,q*********!,11,67.19,15,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'qwerty' | Wykryto sekwencję klawiaturową QWERTY: qwerty | Wykryto wzorzec daty lub rocznika: 2025 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+213,9*******8,9,29.9,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '943009738' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+214,b********l,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'bi0medical' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+215,k*********************a,23,135.3,86,Bardzo silne,False,none,
+216,j*******2,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jhowhan22' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+217,K******b,8,47.63,41,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+218,8***************J,17,111.69,100,Bardzo silne,True,none,
+219,h*******8,9,46.53,12,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'haslo' | Wykryto wzorzec daty lub rocznika: 2008 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+220,1*********3,11,56.87,20,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'q2w3e4r' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+221,s******2,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 's8078602' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+222,M******1,8,47.63,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'mikala91' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+223,s*****************o,19,111.77,86,Bardzo silne,False,none,
+224,J******1,8,47.63,41,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+225,0*********2,11,36.54,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '09283139492' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+226,e****1,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'eq1311' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+227,1********5,10,33.22,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '1412997745' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+228,b***m,5,29.41,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'bay_m' | Hasło jest krótsze niż zalecane minimum (5 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+229,l*********s,11,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'loscheleros' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+230,t****d,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'th3end' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+231,7********6,10,59.54,56,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+232,f**************************n,28,164.71,86,Bardzo silne,False,none,
+233,m*********y,11,56.87,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'myx2reofcly' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+234,K******0,8,52.56,11,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'kawa' | Wykryto sekwencję klawiaturową QWERTY: aw@1 | Wykryto wzorzec daty lub rocznika: 1980 | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+235,K********T,10,59.54,56,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+236,t******s,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'toyaboys' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+237,m********d,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'manunitwed' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+238,w****y,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'wenrey' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+239,j**********i,12,56.41,11,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'joetaveechai' | Niska różnorodność klas znaków w krótkim haśle
+240,8****3,6,19.93,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '822833' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+241,M*********!,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'michal' | Wykryto wzorzec daty lub rocznika: 2005 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+242,n********J,10,65.7,42,Średnie,True,substring,Hasło zawiera znane podciągi słownikowe: attria | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+243,l*******1,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'lisagolf1' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+244,1**********n,12,62.04,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '1342006elfin' | Niska różnorodność klas znaków w krótkim haśle
+245,r*****n,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'rosebyn' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+246,d****0,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'df2010' | Wykryto wzorzec daty lub rocznika: 2010 | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+247,s***********5,13,67.21,11,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'seductive0505' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (0505) | Niska różnorodność klas znaków w krótkim haśle
+248,t********2,10,51.7,14,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'tomasz' | Wykryto wzorzec daty lub rocznika: 2022 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+249,T*********#,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'tomasz' | Wykryto wzorzec daty lub rocznika: 2017 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+250,_********z,10,65.7,61,Silne,True,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+251,p**************a,16,75.21,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'patinajevelocida'
+252,1*********3,11,56.87,9,Bardzo słabe,False,mutated,"Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'qaz2wsx' | Wykryto sekwencję klawiaturową QWERTY: 1qaz, 2wsx | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle"
+253,c********n,10,58.83,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'cass-glenn' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+254,e*****o,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'eltotao' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+255,l****e,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'litsie' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+256,L********$,10,65.7,24,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'lublin' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+257,q***********c,13,67.21,33,Słabe,False,substring,"Hasło zawiera znane podciągi słownikowe: qweasdzxc, qweasdzx | Wykryto sekwencję klawiaturową QWERTY: 3edc | Niska różnorodność klas znaków w krótkim haśle"
+258,z************n,14,65.81,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'zanessahudfron' | Niska różnorodność klas znaków w krótkim haśle
+259,w*********6,11,56.87,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'whitewater6' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+260,b*******7,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'bff261997' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+261,l******3,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'liljon13' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+262,1**************r,16,105.12,100,Bardzo silne,True,none,
+263,s*********r,11,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'stacykelber' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+264,a********e,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ajmnsay24e' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+265,a**********.,12,73.3,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'alexander24.'
+266,@******@,8,48.87,29,Słabe,False,substring,Hasło zawiera znane podciągi słownikowe: anna | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+267,a*****2,7,42.76,14,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'annae' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków)
+268,c********e,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'chelsearae' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+269,l*****1,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'lakai31' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+270,9**1,4,13.29,2,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '9111' | Wykryto powtórzenia lub ciągi: powtórzenia znaków (111) | Hasło jest krótsze niż zalecane minimum (4 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+271,w******e,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'watemate' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+272,W**********@,12,78.84,25,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'wakacje' | Wykryto wzorzec daty lub rocznika: 2003
+273,9******e,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '9bobnote' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+274,R*******f,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+275,l********z,10,65.7,61,Silne,True,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+276,1*****2,7,37.98,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '14/6/92' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+277,3********6,10,33.22,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '3173258896' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+278,S*******7,9,59.13,21,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'szkola' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+279,s****s,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'straks' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+280,q*********9,11,67.19,26,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'qweasdzxc' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+281,1*********3,11,72.27,20,Bardzo słabe,True,substring,"Hasło zawiera znane podciągi słownikowe: zawsx | Wykryto sekwencję klawiaturową QWERTY: 1qaz, @WSX | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)"
+282,m******4,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'mikael04' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+283,t*****i,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'tabrani' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+284,t***?,5,30.54,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'tkm1?' | Hasło jest krótsze niż zalecane minimum (5 < 12 znaków)
+285,n****8,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'nerea8' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+286,d************3,14,72.38,11,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'daadaa19902003' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (daadaa) | Niska różnorodność klas znaków w krótkim haśle
+287,P******0,8,47.63,16,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'pawel' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+288,1********1,10,65.7,18,Bardzo słabe,True,substring,"Hasło zawiera znane podciągi słownikowe: zawsx | Wykryto sekwencję klawiaturową QWERTY: 1qaz, @WSX | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)"
+289,v********n,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'villamelon' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+290,g********d,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'gurugobind' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+291,r*****a,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ricosta' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+292,0*******6,9,29.9,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '032630046' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+293,C********?,10,65.7,24,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'chmura' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+294,p***j,5,23.5,3,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'poroj' | Hasło jest krótsze niż zalecane minimum (5 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+295,W*********$,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'wiosna' | Wykryto wzorzec daty lub rocznika: 1997 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+296,l*****************R,19,124.83,100,Bardzo silne,True,none,
+297,q*****!,7,41.18,2,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'qwerty!' | Wykryto sekwencję klawiaturową QWERTY: qwerty | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+298,k*****!,7,42.76,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'kkx500!' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków)
+299,k***y,5,23.5,3,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'kimpy' | Hasło jest krótsze niż zalecane minimum (5 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+300,q******1,8,48.87,12,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'qazwsx' | Wykryto sekwencję klawiaturową QWERTY: qazw | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+301,t*********6,11,67.19,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'thelane//36' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+302,h****3,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'hen123' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+303,q*********9,11,67.19,26,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'qweasdzxc' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+304,q*******3,9,46.53,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'qazwsx123' | Wykryto sekwencję klawiaturową QWERTY: qazw | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+305,a****9,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'amh129' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+306,0*********0,11,36.54,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '09190020210' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (0202) | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+307,n*****e,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'nhianne' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+308,m**********2,12,62.04,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'm2o2n2i2c2a2' | Niska różnorodność klas znaków w krótkim haśle
+309,g********g,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'gwendalang' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+310,d******2,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'diana272' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+311,m*******w,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+312,f*********l,11,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'fhockeygirl' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+313,q****y,6,28.2,2,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'qwerty' | Wykryto sekwencję klawiaturową QWERTY: qwerty | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+314,r************a,14,65.81,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'revolucionista' | Niska różnorodność klas znaków w krótkim haśle
+315,o********4,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'octobers14' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+316,d*******6,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'dejanim26' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+317,v*****x,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'vickrox' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+318,R***********,12,78.84,25,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'rodzina' | Wykryto wzorzec daty lub rocznika: 1973
+319,6*******1,9,29.9,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '630848701' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+320,k*********2,11,72.27,69,Silne,True,none,Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+321,s********$,10,61.09,23,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'sekret' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+322,b*****k,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'bestiak' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+323,3**********z,12,78.84,12,Bardzo słabe,True,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '3lderscrol!z'
+324,S**********1,12,71.45,23,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'szczecin' | Wykryto wzorzec daty lub rocznika: 1981
+325,e*****1,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'eloc301' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+326,p****r,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'pixter' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+327,s************w,14,82.36,11,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'sarah_sox_drew' | Wykryto sekwencję klawiaturową QWERTY: drew | Niska różnorodność klas znaków w krótkim haśle
+328,s*******f,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 's9512287f' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+329,s*******#,9,59.13,53,Średnie,True,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+330,l******o,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'luisrego' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+331,q******9,8,48.87,12,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'qazwsx' | Wykryto sekwencję klawiaturową QWERTY: qazw | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+332,k**********9,12,62.04,16,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'katowice' | Wykryto wzorzec daty lub rocznika: 1999 | Wykryto powtórzenia lub ciągi: powtórzenia znaków (999) | Niska różnorodność klas znaków w krótkim haśle
+333,I******6,8,47.63,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'iwanna06' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+334,W***********?,13,85.41,25,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'warszawa' | Wykryto wzorzec daty lub rocznika: 1981
+335,9*****0,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '9554790' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+336,z********9,10,65.7,10,Bardzo słabe,True,mutated,"Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'zaq1@wsx' | Wykryto sekwencję klawiaturową QWERTY: zaq1, @WSX | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)"
+337,c**********y,12,56.41,11,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'courtneyandy' | Niska różnorodność klas znaków w krótkim haśle
+338,t*********s,11,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'tigersbears' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+339,m********@,10,61.09,18,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'motor' | Wykryto wzorzec daty lub rocznika: 1985 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+340,M*********@,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'michal' | Wykryto wzorzec daty lub rocznika: 1991 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+341,s*****0,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'skazi90' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+342,a********,9,54.98,16,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'anna' | Wykryto wzorzec daty lub rocznika: 2012 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+343,p***************j,17,111.69,100,Bardzo silne,True,none,
+344,1******r,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '1q2w3e4r' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+345,S*********,10,65.7,24,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'szkola' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+346,a******6,8,41.36,2,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ag123456' | Wykryto sekwencję klawiaturową QWERTY: 123456 | Wykryto powtórzenia lub ciągi: ciągi znaków (123456) | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+347,g*****8,7,36.19,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'gay2008' | Wykryto wzorzec daty lub rocznika: 2008 | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+348,k*********,10,61.09,18,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'kasia' | Wykryto wzorzec daty lub rocznika: 2022 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+349,f*******i,9,42.3,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'finauliti' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+350,k******n,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'kchapman' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+351,k********t,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'kathy80kot' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+352,b*******t,9,42.3,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'brianwatt' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+353,s******7,8,41.36,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'sias2007' | Wykryto wzorzec daty lub rocznika: 2007 | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+354,P******6,8,47.63,16,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'pawel' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+355,i*****y,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'imsosxy' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+356,v******3,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'vigo2423' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+357,k**********9,12,62.04,19,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'k0mput3r' | Wykryto wzorzec daty lub rocznika: 1979 | Niska różnorodność klas znaków w krótkim haśle
+358,0********5,10,33.22,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '0161466805' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+359,j*****7,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jessg87' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+360,A******!,8,52.56,18,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'annas' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+361,t*****6,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'tatis96' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+362,a*******4,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'angel1214' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+363,p*********@,11,67.19,21,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'poznan' | Wykryto wzorzec daty lub rocznika: 1971 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+364,5*****5,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '5289285' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+365,a********t,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ajaxdebest' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+366,P*******3,9,53.59,15,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'pawel' | Wykryto wzorzec daty lub rocznika: 1973 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+367,3****2,6,19.93,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '339692' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+368,b******4,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'baiall14' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+369,0********5,10,59.54,56,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+370,8********b,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '80210596bb' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+371,M********5,10,59.54,18,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'marcin' | Wykryto wzorzec daty lub rocznika: 2025 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+372,E*****3,7,41.68,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'emmie13' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków)
+373,b************1,14,72.38,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'budateamounch1' | Niska różnorodność klas znaków w krótkim haśle
+374,a*****e,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'arethre' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+375,w*********#,11,67.19,19,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'wroclaw' | Wykryto sekwencję klawiaturową QWERTY: aw21 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+376,l******s,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'lovepugs' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+377,K*******#,9,59.13,21,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'krakow' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+378,G*****?,7,45.99,15,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'gory' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków)
+379,j******0,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jess1700' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+380,q***********c,13,67.21,33,Słabe,False,substring,"Hasło zawiera znane podciągi słownikowe: qweasdzxc, qweasdzx | Wykryto sekwencję klawiaturową QWERTY: 3edc | Niska różnorodność klas znaków w krótkim haśle"
+381,H*******J,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+382,l*******7,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'lildee727' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+383,j*******e,9,42.3,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'julzkhate' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+384,q*********!,11,67.19,15,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'qazwsx' | Wykryto sekwencję klawiaturową QWERTY: qazw | Wykryto wzorzec daty lub rocznika: 2025 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+385,M**********,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'michal' | Wykryto wzorzec daty lub rocznika: 2016 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+386,P*******i,9,51.3,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'pamemauri' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+387,w********8,10,51.7,14,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'wiosna' | Wykryto wzorzec daty lub rocznika: 1968 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+388,3********l,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '3canonball' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+389,m********a,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'marlonliza' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+390,h********3,10,65.7,61,Silne,True,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+391,G*******S,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+392,M*********#,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'muzyka' | Wykryto wzorzec daty lub rocznika: 1978 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+393,o******0,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'omarsit0' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+394,j************n,14,65.81,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jimesegupaowen' | Niska różnorodność klas znaków w krótkim haśle
+395,r*******1,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ravenell1' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+396,b********y,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'bethmaytey' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+397,e*****2,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'eddy852' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+398,j****o,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jcyabo' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+399,f*****0,7,36.19,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'fec1970' | Wykryto wzorzec daty lub rocznika: 1970 | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+400,8*****6,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '8122146' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+401,P*******7,9,53.59,15,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'pawel' | Wykryto wzorzec daty lub rocznika: 1987 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+402,1************#,14,91.98,26,Słabe,True,substring,"Hasło zawiera znane podciągi słownikowe: zawsx | Wykryto sekwencję klawiaturową QWERTY: 1qaz, @WSX, 3edc"
+403,1***********@,13,79.41,11,Bardzo słabe,False,mutated,"Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'qaz2wsx' | Wykryto sekwencję klawiaturową QWERTY: 1qaz, 2wsx | Wykryto wzorzec daty lub rocznika: 2026"
+404,d****f,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'd5545f' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+405,b*********e,11,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'blitchspike' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+406,i**********y,12,56.41,11,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'isabeaucorry' | Niska różnorodność klas znaków w krótkim haśle
+407,J******f,8,47.63,41,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+408,Q******K,8,47.63,41,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+409,1*****c,7,36.19,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '1994mac' | Wykryto wzorzec daty lub rocznika: 1994 | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+410,c******6,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'carinb26' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+411,l******0,8,47.63,41,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+412,P**********,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'polska' | Wykryto wzorzec daty lub rocznika: 2012 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+413,a******m,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'aminisum' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+414,d*****,6,35.3,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'didem*' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+415,j*****7,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jahir67' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+416,e******9,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'edwin619' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+417,W*********7,11,65.5,20,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'wakacje' | Wykryto wzorzec daty lub rocznika: 1977 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+418,f***************m,17,103.84,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'felie2008@aol.com' | Wykryto wzorzec daty lub rocznika: 2008
+419,d*****1,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'dadgrl1' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+420,8*******5,9,59.13,53,Średnie,True,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+421,Z*******5,9,53.59,39,Słabe,False,none,Wykryto wzorzec daty lub rocznika: 2015 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+422,r*************X,15,98.55,95,Bardzo silne,True,none,
+423,0*******0,9,29.9,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '034639410' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+424,r******a,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'reinausa' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+425,a******9,8,41.36,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'anna1979' | Wykryto wzorzec daty lub rocznika: 1979 | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+426,l********a,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'luvtoluvya' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+427,1********3,10,33.22,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '1116232683' | Wykryto powtórzenia lub ciągi: powtórzenia znaków (111) | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+428,M**********,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'muzyka' | Wykryto wzorzec daty lub rocznika: 1989 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+429,1***********!,13,79.41,25,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'q2w3e4r' | Wykryto wzorzec daty lub rocznika: 2025
+430,6******0,8,26.58,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '65451360' | Wykryto sekwencję klawiaturową QWERTY: 6545 | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+431,l***********************a,25,147.07,86,Bardzo silne,False,none,
+432,a*********9,11,56.87,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'andirocks19' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+433,i********1,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'iluvvte911' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+434,K*******?,9,59.13,21,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'kamil' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+435,R*********!,11,72.27,28,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'rodzina' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+436,a********8,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'alyssa0818' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+437,X*******P,9,59.13,53,Średnie,True,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+438,5****e,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '56jude' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+439,$********1,10,61.09,23,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'student' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+440,P********@,10,65.7,42,Średnie,True,substring,Hasło zawiera znane podciągi słownikowe: poznan | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+441,0****9,6,19.93,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '002499' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+442,l*********************a,23,135.3,86,Bardzo silne,False,none,
+443,P********G,10,59.54,56,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+444,m***h,5,23.5,3,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'memah' | Hasło jest krótsze niż zalecane minimum (5 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+445,k******************g,20,117.65,86,Bardzo silne,False,none,
+446,k****************a,18,105.89,86,Bardzo silne,False,none,
+447,a****7,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'adie77' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+448,T******6,8,47.63,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'trin1236' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+449,2*******4,9,29.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '202844444' | Wykryto powtórzenia lub ciągi: powtórzenia znaków (44444) | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+450,e*******6,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'extremo86' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+451,0********8,10,33.22,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '0865573448' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+452,8******1,8,26.58,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '89080571' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+453,m********#,10,61.09,18,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'motor' | Wykryto wzorzec daty lub rocznika: 2021 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+454,t*******4,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+455,a*****5,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'aliek05' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+456,K********@,10,65.7,34,Słabe,True,substring,Hasło zawiera znane podciągi słownikowe: kamil | Wykryto wzorzec daty lub rocznika: 2002 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+457,L*******#,9,59.13,17,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'lodz' | Wykryto wzorzec daty lub rocznika: 1968 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+458,4****************&,18,118.26,100,Bardzo silne,True,none,
+459,3****2,6,19.93,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '336462' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+460,j*****************z,19,111.77,86,Bardzo silne,False,none,
+461,3****c,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '30181c' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+462,s************d,14,65.81,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'surrendertogod' | Wykryto sekwencję klawiaturową QWERTY: dert | Niska różnorodność klas znaków w krótkim haśle
+463,s*****h,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'summahh' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+464,G*******#,9,59.13,17,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'gory' | Wykryto wzorzec daty lub rocznika: 2021 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+465,a******9,8,48.87,7,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'asdfgh' | Wykryto sekwencję klawiaturową QWERTY: asdfgh | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+466,2****9,6,19.93,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '249899' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+467,b*******e,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'bee789bee' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+468,m*********$,11,67.19,21,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'michal' | Wykryto wzorzec daty lub rocznika: 2006 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+469,6***4,5,16.61,3,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '63524' | Hasło jest krótsze niż zalecane minimum (5 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+470,2*******T,9,59.13,53,Średnie,True,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+471,s*******m,9,42.3,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'shashatqm' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (shasha) | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+472,S***********,12,78.84,31,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'szczecin'
+473,q*****!,7,41.18,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'qazwsx!' | Wykryto sekwencję klawiaturową QWERTY: qazw | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+474,M********1,10,65.7,19,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'michal' | Wykryto wzorzec daty lub rocznika: 2001 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+475,p*******R,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+476,D********9,10,59.54,13,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'deszcz' | Wykryto sekwencję klawiaturową QWERTY: Desz | Wykryto wzorzec daty lub rocznika: 2009 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+477,G********,9,59.13,17,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'gory' | Wykryto wzorzec daty lub rocznika: 2015 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+478,a*********@,11,67.19,15,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'asdfgh' | Wykryto sekwencję klawiaturową QWERTY: asdfgh | Wykryto wzorzec daty lub rocznika: 2026 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+479,W*********4,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'wakacje' | Wykryto wzorzec daty lub rocznika: 1974 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+480,c****r,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'chinir' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+481,k******2,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'kheasia2' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+482,1*********l,11,56.87,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '1supermodel' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+483,A*****2,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'angel12' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+484,W**********@,12,78.84,44,Średnie,True,substring,Hasło zawiera znane podciągi słownikowe: wroclaw | Wykryto wzorzec daty lub rocznika: 1986
+485,z********!,10,61.09,10,Bardzo słabe,False,mutated,"Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'zaq12wsx' | Wykryto sekwencję klawiaturową QWERTY: zaq1, 2wsx | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)"
+486,m******7,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'mizer667' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+487,T*********7,11,65.5,20,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'telefon' | Wykryto wzorzec daty lub rocznika: 2017 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+488,P*******4,9,59.13,53,Średnie,True,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+489,W********D,10,59.54,56,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+490,4*****9,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '4371119' | Wykryto powtórzenia lub ciągi: powtórzenia znaków (111) | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+491,g*******1,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'giggaman1' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+492,p******0,8,41.36,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'poji2020' | Wykryto wzorzec daty lub rocznika: 2020 | Wykryto powtórzenia lub ciągi: powtórzone segmenty (2020) | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+493,k*************E,15,85.51,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'kimberleyrobbie' | Niska różnorodność klas znaków w krótkim haśle
+494,b*******7,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'booney007' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+495,K******$,8,52.56,45,Średnie,True,none,Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+496,q******1,8,48.87,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'qwerty#1' | Wykryto sekwencję klawiaturową QWERTY: qwerty | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+497,k**********,11,67.19,21,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'krakow' | Wykryto wzorzec daty lub rocznika: 1981 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+498,W**********$,12,78.84,44,Średnie,True,substring,Hasło zawiera znane podciągi słownikowe: wakacje | Wykryto wzorzec daty lub rocznika: 2015
+499,m******1,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'muymal01' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+500,s******1,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'shadyjr1' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+501,m*****4,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'morgo44' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+502,d*******7,9,46.53,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'diogo1997' | Wykryto wzorzec daty lub rocznika: 1997 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+503,w****l,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'worall' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+504,t**********o,12,56.41,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'tumbabarreto' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (baba) | Niska różnorodność klas znaków w krótkim haśle
+505,M******1,8,47.63,16,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'morze' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+506,m*******J,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+507,l****************k,18,105.89,86,Bardzo silne,False,none,
+508,j*****4,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jth3524' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+509,D**********,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'deszcz' | Wykryto wzorzec daty lub rocznika: 1998 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+510,t********0,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'tyrese5010' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+511,u*****6,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'uglyk06' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+512,y*****s,7,41.18,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'yat&sis' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+513,1******k,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '1653ckck' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (ckck) | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+514,K********#,10,65.7,19,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'kamili' | Wykryto wzorzec daty lub rocznika: 1996 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+515,0********6,10,33.22,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '0846941156' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+516,s*****************o,19,111.77,86,Bardzo silne,False,none,
+517,k*********6,11,56.87,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'kahealani06' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+518,r****7,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'rbj557' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+519,t********x,10,65.7,61,Silne,True,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+520,j************************a,26,152.95,86,Bardzo silne,False,none,
+521,Z*******@,9,59.13,37,Słabe,True,substring,Hasło zawiera znane podciągi słownikowe: zameka | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+522,J*****0,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'john120' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+523,P**********,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'poznan' | Wykryto wzorzec daty lub rocznika: 1970 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+524,c*******1,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'carlota91' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+525,p********0,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'primrose20' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+526,5******3,8,26.58,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '53431813' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+527,L*********?,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'lublin' | Wykryto wzorzec daty lub rocznika: 1977 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+528,Z*******T,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+529,3*********w,11,72.27,69,Silne,True,none,Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+530,b*******3,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'berau8863' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+531,i*******8,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ironpen88' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+532,z************@,14,85.52,11,Bardzo słabe,False,mutated,"Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'zaq12wsx' | Wykryto sekwencję klawiaturową QWERTY: zaq1, 2wsx | Wykryto wzorzec daty lub rocznika: 2026"
+533,M************4,14,72.38,11,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'magaja31031984' | Wykryto wzorzec daty lub rocznika: 31031984 | Niska różnorodność klas znaków w krótkim haśle
+534,T****I,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'tqmiri' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+535,p****************************g,30,176.48,86,Bardzo silne,False,none,
+536,c************s,14,72.38,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'czkm31diabetes' | Niska różnorodność klas znaków w krótkim haśle
+537,Z******3,8,47.63,13,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'zima' | Wykryto wzorzec daty lub rocznika: 1973 | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+538,4*****8,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '4988068' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+539,q******9,8,48.87,12,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'qazwsx' | Wykryto sekwencję klawiaturową QWERTY: qazw | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+540,c****s,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'cutles' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+541,a*****+,7,42.76,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'agn000+' | Wykryto powtórzenia lub ciągi: powtórzenia znaków (000) | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków)
+542,n******2,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'nickid52' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+543,b*******9,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'bianca159' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+544,P*********!,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'poznan' | Wykryto wzorzec daty lub rocznika: 1978 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+545,7*******7,9,29.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '720090117' | Wykryto wzorzec daty lub rocznika: 20090117 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+546,K******6,8,52.56,18,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'kasia' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+547,4*******9,9,59.13,53,Średnie,True,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+548,C*******9,9,59.13,21,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'chmura' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+549,M******8,8,47.63,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'moomoo08' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (moomoo) | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+550,0*********0,11,36.54,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '08129164330' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+551,s*********0,11,56.87,16,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'student' | Wykryto wzorzec daty lub rocznika: 1980 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+552,K******4,8,47.63,16,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'kotek' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+553,f*****3,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'feb2823' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+554,-*****************s,19,124.83,100,Bardzo silne,True,none,
+555,q******l,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'qua1girl' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+556,z*******@,9,54.98,34,Słabe,False,substring,Hasło zawiera znane podciągi słownikowe: ameks | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+557,p*********3,11,56.87,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'pulelehua43' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (lele) | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+558,m******7,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'melnd637' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+559,J*********#,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'jesien' | Wykryto wzorzec daty lub rocznika: 2001 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+560,N****9,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'nini69' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (nini) | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+561,n********e,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'nostruggle' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+562,j******o,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jotperro' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+563,r***************4,17,87.89,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ricardojunior0604'
+564,Z******q,8,47.63,41,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+565,x****0,6,36.65,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'x-4000' | Wykryto powtórzenia lub ciągi: powtórzenia znaków (000) | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków)
+566,k******9,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'kagerou9' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+567,4******w,8,47.63,41,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+568,k*******0,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+569,y*****r,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'yleonor' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+570,K*********5,11,72.27,69,Silne,True,none,Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+571,q*******c,9,42.3,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'qweasdzxc' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+572,n******2,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'nasret82' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+573,m********!,10,61.09,18,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'morze' | Wykryto wzorzec daty lub rocznika: 1988 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+574,a************3,14,72.38,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'armando9683823' | Niska różnorodność klas znaków w krótkim haśle
+575,t*****1,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'toomie1' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+576,T**********?,12,78.84,25,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'telefon' | Wykryto wzorzec daty lub rocznika: 2023
+577,t*************s,15,70.51,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'themaximumokiss' | Niska różnorodność klas znaków w krótkim haśle
+578,g*******z,9,42.3,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'greendayz' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+579,a********e,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'andynangie' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+580,k********.,10,58.83,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'komkommer.' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (komkom) | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+581,p********l,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'prettyigrl' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+582,f***********3,13,67.21,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'fairylover123' | Niska różnorodność klas znaków w krótkim haśle
+583,0*******8,9,29.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '029298048' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (2929) | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+584,t********a,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'torressosa' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+585,T******T,8,47.63,41,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+586,t***m,5,23.5,3,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'tykam' | Hasło jest krótsze niż zalecane minimum (5 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+587,i***************z,17,100.0,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'i luv nicky willz'
+588,2**********0,12,39.86,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '290993300690' | Niska różnorodność klas znaków w krótkim haśle
+589,s***********************r,25,147.07,86,Bardzo silne,False,none,
+590,F********t,10,65.7,61,Silne,True,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+591,1*********e,11,56.87,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '14riverside' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+592,K********3,10,59.54,18,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'krakow' | Wykryto wzorzec daty lub rocznika: 2023 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+593,w****7,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'wjrt27' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+594,v**********,11,72.27,69,Silne,True,none,Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+595,l********1,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'lookkaew21' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+596,k***********************o,25,147.07,86,Bardzo silne,False,none,
+597,0********9,10,33.22,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '0879108549' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+598,a****h,6,28.2,2,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'asdfgh' | Wykryto sekwencję klawiaturową QWERTY: asdfgh | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+599,0********8,10,33.22,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '0894871368' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+600,s**********g,12,56.41,11,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'snowyevening' | Niska różnorodność klas znaków w krótkim haśle
+601,2******2,8,47.63,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '23molly2' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+602,S*********t,11,72.27,69,Silne,True,none,Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+603,b********d,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'bobbydavid' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+604,K*******2,9,59.13,21,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'krakow' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+605,G*******m,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+606,K********!,10,65.7,19,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'kamili' | Wykryto wzorzec daty lub rocznika: 1966 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+607,k****n,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'kiakin' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+608,t********8,10,51.7,18,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'telefon' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+609,s******1,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'syukur21' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+610,s**********a,12,56.41,11,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'sarahjessica' | Niska różnorodność klas znaków w krótkim haśle
+611,l*********e,11,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'laurennjake' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+612,1*********3,11,56.87,20,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'q2w3e4r' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+613,i*********7,11,56.87,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ihatebuck17' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+614,$**********#,12,73.3,23,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'studenti' | Wykryto wzorzec daty lub rocznika: 1992
+615,n******3,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'niki8653' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+616,r*********3,11,72.27,69,Silne,True,none,Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+617,m*******5,9,46.53,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'm05121975' | Wykryto wzorzec daty lub rocznika: 05121975 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+618,C******Q,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'co4886mq' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+619,0********9,10,33.22,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '0814275359' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+620,p********l,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'pandorabil' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+621,z*********8,11,56.87,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'zyrrhaine28' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+622,z*******!,9,54.98,4,Bardzo słabe,False,exact,"Dokładne dopasowanie w bazie wycieków/słowniku: 'zaq12wsx!' | Wykryto sekwencję klawiaturową QWERTY: zaq1, 2wsx | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)"
+623,5*****6,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '5307966' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+624,C********6,10,65.7,19,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'chmura' | Wykryto wzorzec daty lub rocznika: 2026 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+625,R**********@,12,78.84,37,Słabe,True,substring,Hasło zawiera znane podciągi słownikowe: rodzina | Wykryto wzorzec daty lub rocznika: 2020 | Wykryto powtórzenia lub ciągi: powtórzone segmenty (2020)
+626,C*********@,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'chmura' | Wykryto wzorzec daty lub rocznika: 2019 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+627,P********$,10,65.7,19,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'pilka' | Wykryto wzorzec daty lub rocznika: 2025 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+628,K********?,10,65.7,19,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'kasia' | Wykryto wzorzec daty lub rocznika: 1970 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+629,z*******4,9,54.98,39,Słabe,False,none,Wykryto wzorzec daty lub rocznika: 2004 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+630,t******m,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'timminem' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+631,9*******0,9,29.9,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '916670150' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+632,_*******9,9,59.13,53,Średnie,True,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+633,e************r,14,65.81,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'earlcoledecker' | Niska różnorodność klas znaków w krótkim haśle
+634,W**********?,12,78.84,25,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'wroclaw' | Wykryto wzorzec daty lub rocznika: 1994
+635,c********@,10,61.09,23,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'chmura' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+636,5**********2,12,39.86,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '553724465922' | Niska różnorodność klas znaków w krótkim haśle
+637,g********3,10,51.7,14,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'gdansk' | Wykryto wzorzec daty lub rocznika: 2003 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+638,c*********3,11,67.19,11,Bardzo słabe,False,exact,"Dokładne dopasowanie w bazie wycieków/słowniku: 'camel...333' | Wykryto powtórzenia lub ciągi: powtórzenia znaków (..., 333) | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)"
+639,3*****0,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '3923290' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+640,$**********$,12,73.3,41,Średnie,False,substring,Hasło zawiera znane podciągi słownikowe: studenti | Wykryto wzorzec daty lub rocznika: 1995
+641,R*********!,11,72.27,28,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'rodzina' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+642,0*********4,11,36.54,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '09286265864' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+643,j**************h,16,94.12,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jordan-ang-bench'
+644,S*****S,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'sangris' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+645,b*********l,11,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'boyluvergrl' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+646,0********9,10,33.22,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '0834320249' | Wykryto sekwencję klawiaturową QWERTY: 3432 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+647,j*****y,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jobunny' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+648,0*******0,9,29.9,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '039351310' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+649,M*******#,9,59.13,21,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'motor' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+650,s*******a,9,42.3,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'sarahsasa' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (sasa) | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+651,g****l,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'geikel' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+652,m*******7,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'meaghan77' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+653,1*******!,9,54.98,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '1q2w3e4r!' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+654,L*********#,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'lublin' | Wykryto wzorzec daty lub rocznika: 1982 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+655,5******3,8,26.58,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '58850853' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+656,l*********h,11,72.27,69,Silne,True,none,Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+657,9*********F,11,72.27,69,Silne,True,none,Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+658,p********$,10,61.09,18,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'praca' | Wykryto wzorzec daty lub rocznika: 1979 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+659,m******3,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'malang83' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+660,G*****7,7,41.68,14,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'gory' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków)
+661,p*******#,9,54.98,19,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'pawel' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+662,1******8,8,26.58,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '12997688' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+663,d*****5,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'davis45' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+664,2****9,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '28sh09' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+665,D******0,8,47.63,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'dada4530' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (dada) | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+666,p************1,14,72.38,11,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'patriciang1991' | Wykryto wzorzec daty lub rocznika: 1991 | Niska różnorodność klas znaków w krótkim haśle
+667,c*********#,11,67.19,21,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'chmura' | Wykryto wzorzec daty lub rocznika: 1988 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+668,b****7,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'bcvc87' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+669,1*****s,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '1025jbs' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+670,s******!,8,47.06,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'schlong!' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+671,1*****h,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '14569gh' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+672,9********m,10,59.54,56,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+673,L*******?,9,59.13,21,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'lublin' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+674,m*******x,9,42.3,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'matrixbox' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+675,0*******6,9,29.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '060642506' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (0606) | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+676,S*******A,9,52.94,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'sexy^mama' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (mama) | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+677,1*****y,7,36.19,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '1991bay' | Wykryto wzorzec daty lub rocznika: 1991 | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+678,k**************,15,91.63,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'keivellaki1212*' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (1212)
+679,R******3,8,47.63,16,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'rower' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+680,o************************a,26,152.95,86,Bardzo silne,False,none,
+681,m******1,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'melia181' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+682,L*******$,9,59.13,29,Słabe,True,substring,Hasło zawiera znane podciągi słownikowe: lato | Wykryto wzorzec daty lub rocznika: 2007 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+683,j******t,8,47.63,29,Słabe,False,substring,Hasło zawiera znane podciągi słownikowe: tant | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+684,m*******H,9,59.13,53,Średnie,True,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+685,6*******W,9,59.13,53,Średnie,True,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+686,a*******e,9,42.3,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'alanbyrne' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+687,P*******,8,52.56,18,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'pilka' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+688,S*********$,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'sekret' | Wykryto wzorzec daty lub rocznika: 1997 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+689,g********?,10,61.09,23,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'gdansk' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+690,l****1,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'lyme21' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+691,a***********9,13,67.21,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'archfiend1989' | Wykryto wzorzec daty lub rocznika: 1989 | Niska różnorodność klas znaków w krótkim haśle
+692,z*******3,9,46.53,3,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'zxcvbn123' | Wykryto sekwencję klawiaturową QWERTY: zxcvbn | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+693,k*******1,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+694,z*********#,11,72.27,29,Słabe,True,none,"Wykryto sekwencję klawiaturową QWERTY: zaq1, 2wsx | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)"
+695,d****************k,18,105.89,86,Bardzo silne,False,none,
+696,2****P,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '2304mp' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+697,s*******6,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'steffeis6' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+698,d********J,10,59.54,56,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+699,i*********1,11,56.87,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'iluvboys101' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+700,0********0,10,33.22,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '0890010130' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (0101) | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+701,s*********h,11,64.71,11,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'sweet-tooth' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+702,1*****d,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '1337g0d' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+703,n****9,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'nccu99' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+704,T********?,10,65.7,24,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'tomasz' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+705,r*****6,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'rusty06' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+706,p***********0,13,67.21,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'putanginamo00' | Niska różnorodność klas znaków w krótkim haśle
+707,0****9,6,19.93,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '084619' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+708,s*******c,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+709,b********o,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'beleuzinho' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+710,0********1,10,33.22,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '0870293021' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+711,d**********e,12,56.41,11,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'downloadable' | Niska różnorodność klas znaków w krótkim haśle
+712,T******8,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 't1k5a7j8' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+713,6*********v,11,72.27,69,Silne,True,none,Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+714,k*****************a,19,111.77,86,Bardzo silne,False,none,
+715,m*******#,9,54.98,19,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'motor' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+716,P********8,10,65.7,19,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'poznan' | Wykryto wzorzec daty lub rocznika: 1978 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+717,M*******9,9,59.13,21,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'muzyka' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+718,j*****1,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jess841' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+719,d******1,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'dslsfs21' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+720,a*********n,11,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'amandairwin' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+721,B********j,10,65.7,61,Silne,True,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+722,s*****************r,19,111.77,86,Bardzo silne,False,none,
+723,h*********3,11,56.87,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'honkydorry3' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+724,h****s,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'hinans' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+725,z****n,6,28.2,2,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'zxcvbn' | Wykryto sekwencję klawiaturową QWERTY: zxcvbn | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+726,G*******#,9,59.13,14,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'gory' | Wykryto wzorzec daty lub rocznika: 2000 | Wykryto powtórzenia lub ciągi: powtórzenia znaków (000) | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+727,K******4,8,47.63,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'kawi1234' | Wykryto sekwencję klawiaturową QWERTY: 1234 | Wykryto powtórzenia lub ciągi: ciągi znaków (1234) | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+728,6*********J,11,72.27,69,Silne,True,none,Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+729,C*********#,11,72.27,19,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'chmura' | Wykryto wzorzec daty lub rocznika: 1999 | Wykryto powtórzenia lub ciągi: powtórzenia znaków (999) | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+730,l*****a,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'laloata' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+731,c******4,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'casper24' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+732,c**********9,12,62.04,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'calendario79' | Niska różnorodność klas znaków w krótkim haśle
+733,8*****6,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '8667086' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+734,P*******7,9,53.59,15,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'pawel' | Wykryto wzorzec daty lub rocznika: 1967 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+735,k**************a,16,94.12,82,Bardzo silne,False,none,
+736,"v*****,",7,42.76,7,Bardzo słabe,False,exact,"Dokładne dopasowanie w bazie wycieków/słowniku: 'v19dy1,' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków)"
+737,c********5,10,51.7,14,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'chmura' | Wykryto wzorzec daty lub rocznika: 1975 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+738,v****a,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'vancha' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+739,r******m,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'reerysam' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+740,6*****6,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '6ollie6' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+741,o**************k,16,94.12,82,Bardzo silne,False,none,
+742,T**********,11,72.27,28,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'telefon' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+743,$***********!,13,79.41,21,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'szczecin' | Wykryto wzorzec daty lub rocznika: 2020 | Wykryto powtórzenia lub ciągi: powtórzone segmenty (2020)
+744,w***********t,13,61.11,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'walnutthebest' | Niska różnorodność klas znaków w krótkim haśle
+745,X*********l,11,72.27,69,Silne,True,none,Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+746,l********s,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'langerhans' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+747,M********@,10,65.7,19,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'morze' | Wykryto wzorzec daty lub rocznika: 2015 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+748,B****h,6,34.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'behbeh' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (behbeh) | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+749,6*****6,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '6455896' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+750,Z*******?,9,59.13,17,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'zima' | Wykryto wzorzec daty lub rocznika: 2015 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+751,b******9,8,48.87,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'bunny_39' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+752,W***********#,13,85.41,25,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'warszawa' | Wykryto wzorzec daty lub rocznika: 1993
+753,T******p,8,47.63,41,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+754,v*******7,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'vaquero97' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+755,j********8,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'juicyfrui8' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+756,1***6,5,16.61,3,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '11436' | Hasło jest krótsze niż zalecane minimum (5 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+757,K*********1,11,65.5,26,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'komputer' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+758,q****x,6,28.2,2,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'qazwsx' | Wykryto sekwencję klawiaturową QWERTY: qazw | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+759,m**********2,12,62.04,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'manga8246642' | Niska różnorodność klas znaków w krótkim haśle
+760,p****a,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'piunga' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+761,g*****0,7,36.19,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'gas1990' | Wykryto wzorzec daty lub rocznika: 1990 | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+762,l******9,8,41.36,10,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'lato' | Wykryto wzorzec daty lub rocznika: 1969 | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+763,z*********@,11,67.19,15,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'zxcvbn' | Wykryto sekwencję klawiaturową QWERTY: zxcvbn | Wykryto wzorzec daty lub rocznika: 2026 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+764,p*******8,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'paddy7368' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+765,j***********************s,25,147.07,86,Bardzo silne,False,none,
+766,r***n,5,29.41,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'r-man' | Hasło jest krótsze niż zalecane minimum (5 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+767,i******3,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'inyka123' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+768,g********4,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'goliath004' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+769,t******2,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'tiggali2' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+770,r*******t,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'rny2320yt' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+771,m****n,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'mobson' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+772,3****3,6,19.93,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '337623' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+773,s*****9,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'sohel89' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+774,a***3,5,25.85,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ayf23' | Hasło jest krótsze niż zalecane minimum (5 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+775,9*****************3,19,124.83,100,Bardzo silne,True,none,
+776,C******v,8,47.63,41,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+777,J*********!,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'jesien' | Wykryto wzorzec daty lub rocznika: 2023 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+778,W***********,12,78.84,25,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'wakacje' | Wykryto wzorzec daty lub rocznika: 1979
+779,b****0,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'bkbk40' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (bkbk) | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+780,1*****e,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '123cake' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+781,l*******y,9,52.94,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'loiro spy' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+782,2********,9,59.13,53,Średnie,True,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+783,z*******5,9,46.53,21,Słabe,False,substring,Hasło zawiera znane podciągi słownikowe: ameki | Wykryto wzorzec daty lub rocznika: 1995 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+784,l***********8,13,67.21,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'lazyjauria178' | Niska różnorodność klas znaków w krótkim haśle
+785,l*******!,9,54.98,16,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'lodz' | Wykryto wzorzec daty lub rocznika: 1974 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+786,6*****6,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '6368346' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+787,#******l,8,48.87,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '#5v-ball' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+788,z********9,10,65.7,10,Bardzo słabe,True,mutated,"Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'zaq1@wsx' | Wykryto sekwencję klawiaturową QWERTY: zaq1, @WSX | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)"
+789,c********************S,22,144.54,100,Bardzo silne,True,none,
+790,R*********?,11,72.27,28,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'rodzina' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+791,3*******K,9,59.13,53,Średnie,True,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+792,r******7,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'rachey07' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+793,k*******i,9,42.3,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'kokoszeli' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (koko) | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+794,K***********@,13,85.41,59,Średnie,True,substring,"Hasło zawiera znane podciągi słownikowe: katow, katowice"
+795,W*********0,11,65.5,20,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'wakacje' | Wykryto wzorzec daty lub rocznika: 1980 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+796,1***********d,13,79.41,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '142509_jenhad'
+797,9****i,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '9esami' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+798,w*****h,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'winnith' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+799,k*************************a,27,158.83,86,Bardzo silne,False,none,
+800,9********4,10,33.22,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '9192369604' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+801,d****1,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'dark21' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+802,1*****a,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '112211a' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+803,j********p,10,47.0,7,Bardzo słabe,False,exact,"Dokładne dopasowanie w bazie wycieków/słowniku: 'jojojvjpjp' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (jojo, jpjp) | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle"
+804,S***********$,13,85.41,25,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'szczecin' | Wykryto wzorzec daty lub rocznika: 1994
+805,7*******W,9,59.13,53,Średnie,True,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+806,2********1,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '22amelia81' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+807,q*******3,9,46.53,3,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'qwerty123' | Wykryto sekwencję klawiaturową QWERTY: qwerty | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+808,b********6,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'bow2540256' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+809,b********1,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'bayamonaj1' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+810,H********q,10,59.54,39,Słabe,False,substring,Hasło zawiera znane podciągi słownikowe: benga | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+811,f********0,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'flower1660' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+812,P*********,10,65.7,24,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'piesek' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+813,x*****0,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'xsara00' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+814,K***********@,13,85.41,50,Średnie,True,substring,Hasło zawiera znane podciągi słownikowe: katowice | Wykryto powtórzenia lub ciągi: powtórzenia znaków (000)
+815,W********0,10,59.54,56,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+816,w*******S,9,59.13,53,Średnie,True,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+817,H*******9,9,53.59,15,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'haslo' | Wykryto wzorzec daty lub rocznika: 1989 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+818,t***a,5,23.5,3,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'tauca' | Hasło jest krótsze niż zalecane minimum (5 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+819,W*******k,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+820,d********************n,22,129.42,86,Bardzo silne,False,none,
+821,q*******3,9,46.53,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'qazwsx123' | Wykryto sekwencję klawiaturową QWERTY: qazw | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+822,J*********!,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'jesien' | Wykryto wzorzec daty lub rocznika: 1983 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+823,Z*******6,9,53.59,39,Słabe,False,none,Wykryto wzorzec daty lub rocznika: 2026 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+824,z************!,14,85.52,11,Bardzo słabe,False,mutated,"Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'zaq12wsx' | Wykryto sekwencję klawiaturową QWERTY: zaq1, 2wsx | Wykryto wzorzec daty lub rocznika: 2025"
+825,K*******6,9,53.59,15,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'kamil' | Wykryto wzorzec daty lub rocznika: 2006 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+826,i********4,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ioda100374' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+827,s*********a,11,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'soskesagara' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+828,T**********?,12,78.84,25,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'telefon' | Wykryto wzorzec daty lub rocznika: 2017
+829,t**l,4,18.8,2,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'tzml' | Hasło jest krótsze niż zalecane minimum (4 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+830,d***************e,17,87.89,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'd2561162712lildre'
+831,b********o,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'brokenpepo' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+832,P********!,10,65.7,24,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'poznan' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+833,n******v,8,47.63,41,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+834,b********s,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'bossylopes' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+835,p*****9,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'paul239' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+836,q****x,6,28.2,2,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'qazwsx' | Wykryto sekwencję klawiaturową QWERTY: qazw | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+837,K********,9,59.13,17,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'kawa' | Wykryto wzorzec daty lub rocznika: 2026 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+838,K**********6,12,71.45,23,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'katowice' | Wykryto wzorzec daty lub rocznika: 1986
+839,K*********,10,65.7,19,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'kamil' | Wykryto wzorzec daty lub rocznika: 2010 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+840,2*************a,15,98.55,12,Bardzo słabe,True,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '271045%amandita'
+841,P*******S,9,53.59,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'p5a8l1c2s' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+842,C*****2,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'cancer2' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+843,p********?,10,61.09,18,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'pawel' | Wykryto wzorzec daty lub rocznika: 1992 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+844,g*******6,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+845,S***********#,13,85.41,25,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'szczecin' | Wykryto wzorzec daty lub rocznika: 2007
+846,p********1,10,59.54,56,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+847,f****4,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'fox124' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+848,W*********4,11,72.27,28,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'warszawa' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+849,%*******2,9,59.13,53,Średnie,True,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+850,1**************r,16,82.72,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '1977rosariorosar' | Wykryto wzorzec daty lub rocznika: 1977
+851,Z******5,8,52.56,45,Średnie,True,none,Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+852,S***********$,13,85.41,25,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'szczecin' | Wykryto wzorzec daty lub rocznika: 1997
+853,w**************a,16,94.12,82,Bardzo silne,False,none,
+854,T********7,10,59.54,18,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'tomasz' | Wykryto wzorzec daty lub rocznika: 1977 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+855,l*********j,11,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'lokitapetij' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+856,a*******a,9,42.3,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'afiqsofea' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+857,3*******b,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+858,4*****6,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '4287756' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+859,z********1,10,65.7,10,Bardzo słabe,True,mutated,"Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'zaq1@wsx' | Wykryto sekwencję klawiaturową QWERTY: zaq1, @WSX | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)"
+860,0*******1,9,29.9,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '014030181' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+861,D*********#,11,72.27,17,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'deszcz' | Wykryto sekwencję klawiaturową QWERTY: Desz | Wykryto wzorzec daty lub rocznika: 1973 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+862,s*********0,11,56.87,20,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'szczecin' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+863,m*********k,11,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'mynameisfak' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+864,b****2,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'bush32' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+865,t***********,12,73.3,23,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'telefon' | Wykryto wzorzec daty lub rocznika: 1981
+866,h*****5,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'hanaa65' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+867,3******h,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '305south' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+868,h*********2,11,56.87,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'hola5360062' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+869,s***************q,17,111.69,100,Bardzo silne,True,none,
+870,Z******?,8,52.56,18,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'zima' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+871,J*********#,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'jesien' | Wykryto wzorzec daty lub rocznika: 2010 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+872,c******4,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'chell594' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+873,M**********,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'marcin' | Wykryto wzorzec daty lub rocznika: 2023 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+874,g******2,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'gary4382' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+875,s*********1,11,56.87,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'sugarbuger1' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+876,q*********!,11,67.19,15,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'qazwsx' | Wykryto sekwencję klawiaturową QWERTY: qazw | Wykryto wzorzec daty lub rocznika: 2025 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+877,Z********?,10,65.7,34,Słabe,True,substring,Hasło zawiera znane podciągi słownikowe: ameki | Wykryto wzorzec daty lub rocznika: 1973 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+878,d******o,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'diannego' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+879,h*******2,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'huskinmi2' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+880,A********,9,59.13,17,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'anna' | Wykryto wzorzec daty lub rocznika: 1974 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+881,c****3,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'cpt123' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+882,i*******!,9,52.94,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ilubbyoo!' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+883,0********9,10,33.22,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '0853241169' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+884,#********h,10,65.7,61,Silne,True,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+885,1********1,10,65.7,18,Bardzo słabe,True,substring,"Hasło zawiera znane podciągi słownikowe: zawsx | Wykryto sekwencję klawiaturową QWERTY: 1qaz, @WSX | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)"
+886,P********#,10,65.7,19,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'praca' | Wykryto wzorzec daty lub rocznika: 1970 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+887,M*******0,9,53.59,15,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'motor' | Wykryto wzorzec daty lub rocznika: 2010 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+888,q****x,6,28.2,2,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'qazwsx' | Wykryto sekwencję klawiaturową QWERTY: qazw | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+889,Z*********!,11,72.27,69,Silne,True,none,Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+890,j*******5,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jazhi0605' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+891,M********$,10,65.7,34,Słabe,True,substring,Hasło zawiera znane podciągi słownikowe: motori | Wykryto wzorzec daty lub rocznika: 1990 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+892,W***********@,13,85.41,25,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'warszawa' | Wykryto wzorzec daty lub rocznika: 2010
+893,o************a,14,65.81,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'oscarulloameza' | Niska różnorodność klas znaków w krótkim haśle
+894,M********s,10,57.0,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'monkeyjess' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+895,z******#,8,51.28,12,Bardzo słabe,False,substring,Hasło zawiera znane podciągi słownikowe: zxcvbn | Wykryto sekwencję klawiaturową QWERTY: zxcvbn | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+896,c*******5,9,54.98,10,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'captain_5' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+897,c*********!,11,67.19,21,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'chmura' | Wykryto wzorzec daty lub rocznika: 1970 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+898,g******9,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'gambit79' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+899,m*******8,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'msbrown08' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+900,h********1,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'hotcakes21' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+901,m*******7,9,46.53,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'moshy1987' | Wykryto wzorzec daty lub rocznika: 1987 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+902,N*****1,7,41.68,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'navdip1' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków)
+903,i**********5,12,62.04,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ihateyouso25' | Niska różnorodność klas znaków w krótkim haśle
+904,l******a,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'leposava' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+905,a*****m,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'aldogem' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+906,P********4,10,59.54,18,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'polska' | Wykryto wzorzec daty lub rocznika: 2014 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+907,m****1,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'msvon1' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+908,i****n,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'immann' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+909,k**************o,16,94.12,82,Bardzo silne,False,none,
+910,j****1,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jhao11' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+911,L****8,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'lc8218' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+912,k******4,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'kimpot04' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+913,j*******7,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'jandira27' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+914,0*******3,9,29.9,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '058661943' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+915,m********1,10,51.7,14,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'michal' | Wykryto wzorzec daty lub rocznika: 2001 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+916,r******!,8,47.06,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'robots!!' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+917,1**********c,12,62.04,5,Bardzo słabe,False,exact,"Dokładne dopasowanie w bazie wycieków/słowniku: '1qaz2wsx3edc' | Wykryto sekwencję klawiaturową QWERTY: 1qaz, 2wsx, 3edc | Niska różnorodność klas znaków w krótkim haśle"
+918,1****0,6,19.93,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '162080' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+919,E*****r,7,39.9,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'eisbaer' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+920,2******1,8,26.58,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '27041961' | Wykryto wzorzec daty lub rocznika: 27041961 | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+921,s******a,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'sasheona' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+922,z********1,10,65.7,10,Bardzo słabe,True,mutated,"Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'zaq1@wsx' | Wykryto sekwencję klawiaturową QWERTY: zaq1, @WSX | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)"
+923,1******C,8,47.63,41,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+924,l*********a,11,64.71,11,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'laab_bayona' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+925,N*********P,11,72.27,69,Silne,True,none,Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+926,k***********************a,25,147.07,86,Bardzo silne,False,none,
+927,1********w,10,59.54,47,Średnie,False,none,Wykryto powtórzenia lub ciągi: powtórzone segmenty (vw9vw9) | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+928,k****m,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'keddum' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+929,7*****7,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '7578817' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+930,o***************************t,29,170.6,86,Bardzo silne,False,none,
+931,F*****A,7,32.9,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'fontana' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+932,k************************k,26,152.95,86,Bardzo silne,False,none,
+933,t********8,10,51.7,14,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'tomasz' | Wykryto wzorzec daty lub rocznika: 1968 | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+934,p******o,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'producao' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+935,5*****2,7,23.25,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '5452072' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+936,g***************w,17,79.91,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'gudgirlgonebadadw' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (adad)
+937,G******@,8,52.56,18,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'gory' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+938,C********9,10,65.7,61,Silne,True,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+939,g*****7,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'glenn37' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+940,1********#,10,65.7,18,Bardzo słabe,True,substring,"Hasło zawiera znane podciągi słownikowe: zawsx | Wykryto sekwencję klawiaturową QWERTY: 1qaz, @WSX | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)"
+941,p*******p,9,42.3,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'pooshrimp' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+942,T******9,8,47.63,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'tvajbj69' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+943,P*******g,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+944,T***********,12,78.84,25,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'telef0n' | Wykryto wzorzec daty lub rocznika: 1984
+945,f***a,5,23.5,3,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'feaaa' | Wykryto powtórzenia lub ciągi: powtórzenia znaków (aaa) | Hasło jest krótsze niż zalecane minimum (5 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+946,5*****g,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '5618mag' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+947,K**********#,12,78.84,31,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'komputer'
+948,l*******r,9,42.3,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'lizyoscar' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+949,k********a,10,47.0,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'khakishika' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+950,t********2,10,51.7,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'tylerlili2' | Wykryto powtórzenia lub ciągi: powtórzone segmenty (lili) | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+951,0********2,10,33.22,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '0832901582' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+952,d*******1,9,46.53,8,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'dominque1' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+953,M********$,10,65.7,42,Średnie,True,substring,Hasło zawiera znane podciągi słownikowe: marcin | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+954,q******1,8,48.87,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'qwerty#1' | Wykryto sekwencję klawiaturową QWERTY: qwerty | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+955,H**************4,16,105.12,100,Bardzo silne,True,none,
+956,d******T,8,47.63,41,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+957,W*********5,11,65.5,20,Bardzo słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'wakacje' | Wykryto wzorzec daty lub rocznika: 1985 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+958,2****0,6,19.93,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '291160' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+959,c*********#,11,67.19,21,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'chmura' | Wykryto wzorzec daty lub rocznika: 1987 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+960,L********,9,59.13,17,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'lato' | Wykryto wzorzec daty lub rocznika: 1992 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+961,l*********************a,23,135.3,86,Bardzo silne,False,none,
+962,#*******k,9,59.13,53,Średnie,True,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+963,k******a,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'kuaaloha' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+964,z********j,10,59.54,56,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+965,v*********b,11,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'vamosalclub' | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+966,W******L,8,47.63,41,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (8 < 12 znaków)
+967,z*********9,11,67.19,11,Bardzo słabe,False,mutated,"Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'zaq12wsx' | Wykryto sekwencję klawiaturową QWERTY: zaq1, 2wsx | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)"
+968,o***********k,13,61.11,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'oliveandspook' | Niska różnorodność klas znaków w krótkim haśle
+969,l*******s,9,42.3,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'lucylewis' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+970,-*********m,11,72.27,69,Silne,True,none,Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+971,1***********@,13,85.41,20,Bardzo słabe,True,substring,"Hasło zawiera znane podciągi słownikowe: zawsx | Wykryto sekwencję klawiaturową QWERTY: 1qaz, @WSX | Wykryto wzorzec daty lub rocznika: 2026"
+972,B********8,10,65.7,61,Silne,True,none,Hasło jest krótsze niż zalecane minimum (10 < 12 znaków)
+973,c******c,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'crislync' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+974,0*****1,7,42.76,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '0r16@m1' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków)
+975,r***r,5,23.5,3,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'roper' | Hasło jest krótsze niż zalecane minimum (5 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+976,t****x,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'thopax' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+977,8*******3,9,29.9,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '852461793' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+978,1******3,8,26.58,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '17340093' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+979,9******4,8,26.58,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '97499514' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+980,h**********r,12,62.04,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'hisstar4ever' | Niska różnorodność klas znaków w krótkim haśle
+981,D*********#,11,72.27,17,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'deszcz' | Wykryto sekwencję klawiaturową QWERTY: Desz | Wykryto wzorzec daty lub rocznika: 2003 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+982,r***********8,13,67.21,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'rawlinda62998' | Niska różnorodność klas znaków w krótkim haśle
+983,a************8,14,72.38,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'amix100pre2818' | Niska różnorodność klas znaków w krótkim haśle
+984,t**************i,16,75.21,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'trecedemarzolumi'
+985,q********c,10,51.7,13,Bardzo słabe,False,substring,"Hasło zawiera znane podciągi słownikowe: qwerty | Wykryto sekwencję klawiaturową QWERTY: qwerty, 3edc | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle"
+986,n*******s,9,42.3,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'ncisrules' | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+987,s************n,14,72.38,12,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'so9fla05steven' | Niska różnorodność klas znaków w krótkim haśle
+988,c****u,6,28.2,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'cobuku' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+989,r*****8,7,36.19,5,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'rw52788' | Hasło jest krótsze niż zalecane minimum (7 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+990,1****D,6,31.02,4,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '123ped' | Hasło jest krótsze niż zalecane minimum (6 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+991,m******a,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'mayeesha' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+992,l********t,10,51.7,9,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'lady2sweet' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+993,C*********$,11,72.27,22,Słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'chmura' | Wykryto wzorzec daty lub rocznika: 2008 | Hasło jest krótsze niż zalecane minimum (11 < 12 znaków)
+994,7*******f,9,53.59,48,Średnie,False,none,Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+995,x**********a,12,56.41,11,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'xhikitalinda' | Niska różnorodność klas znaków w krótkim haśle
+996,d******7,8,41.36,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'demiz617' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+997,R*******#,9,59.13,16,Bardzo słabe,True,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'rower' | Wykryto sekwencję klawiaturową QWERTY: wer2 | Hasło jest krótsze niż zalecane minimum (9 < 12 znaków)
+998,0********0,10,33.22,7,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: '0855325800' | Hasło jest krótsze niż zalecane minimum (10 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+999,F******G,8,37.6,6,Bardzo słabe,False,exact,Dokładne dopasowanie w bazie wycieków/słowniku: 'flameing' | Hasło jest krótsze niż zalecane minimum (8 < 12 znaków) | Niska różnorodność klas znaków w krótkim haśle
+1000,s************,13,79.41,25,Słabe,False,mutated,Wykryto zmutowane słowo słownikowe (leetspeak/afiksy): rdzeń 'szczecin' | Wykryto wzorzec daty lub rocznika: 2016
